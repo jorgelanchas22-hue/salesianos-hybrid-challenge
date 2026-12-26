@@ -1,0 +1,10 @@
+{
+  "name": "Salesianos Hybrid Challenge",
+  "short_name": "Hybrid",
+  "lang": "es",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#17338f",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

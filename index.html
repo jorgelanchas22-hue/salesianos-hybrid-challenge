@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.gstatic.com https://apis.google.com; connect-src 'self' https://*.googleapis.com https://www.gstatic.com; frame-src https://*.firebaseapp.com https://accounts.google.com; img-src 'self' data: https://www.google.com; style-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="description" content="Competición de carrera y estaciones para 4.º ESO en Salesianos San Pedro, Triana.">
+  <meta name="theme-color" content="#17338f">
+  <title>Salesianos Hybrid Challenge</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header no-print">
+    <a class="brand" href="#/"><img src="icon.svg" alt="" width="36" height="36"> <span>Hybrid Challenge</span></a>
+    <nav class="site-nav" aria-label="Principal">
+      <a href="#/">Inicio</a><a href="#/clasificacion">Clasificación</a><a href="#/historial">Historial</a><a href="#/cronometro">Mi cronómetro</a><a href="#/panel">Panel docente</a>
+    </nav>
+  </header>
+  <p id="demo-banner" class="banner no-print" hidden>Modo demostración: todos los datos son ficticios. No escribas datos reales de alumnado.</p>
+  <p id="status" class="banner banner-warn no-print" role="status" hidden></p>
+  <main id="contenido" tabindex="-1"><p class="loading">Cargando…</p></main>
+  <footer class="site-footer no-print">Departamento de Educación Física. Salesianos San Pedro, Triana, Sevilla.</footer>
+  <div id="toast" class="toast" role="status" hidden></div>
+  <noscript>Esta aplicación necesita JavaScript.</noscript>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
